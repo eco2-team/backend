@@ -1,6 +1,6 @@
 # Ansible Playbooks
 
-이 디렉터리는 Terraform로 생성된 14-Node 클러스터에 대해 **최소한의 부트스트랩만 수행**합니다. 나머지 리소스(Calico Helm, ExternalSecrets, Operators, 애플리케이션)는 전부 ArgoCD(App-of-Apps)에서 관리되므로, Ansible의 책임 범위는 아래처럼 단순화되었습니다.
+이 디렉터리는 Terraform로 생성된 24-Node 클러스터에 대해 **최소한의 부트스트랩만 수행**합니다. 나머지 리소스(Calico Helm, ExternalSecrets, Operators, 애플리케이션)는 전부 ArgoCD(App-of-Apps)에서 관리되므로, Ansible의 책임 범위는 아래처럼 단순화되었습니다.
 
 ## 담당 범위
 1. OS/컨테이너 런타임 준비 (`common`, `docker`, `kubernetes` roles)
@@ -22,7 +22,7 @@ ansible-playbook -i inventory/hosts.ini site.yml \
 ## 주요 파일
 | 파일 | 설명 |
 |------|------|
-| `inventory/hosts.ini` | 14 노드(master/api/worker/infra) IP 정보 (Terraform output) |
+| `inventory/hosts.ini` | 24 노드(master 1 · api 8 · worker 4 · data·messaging·observability·gateway 11) IP 정보 (Terraform output) |
 | `inventory/group_vars/all.yml` | Kubernetes/ArgoCD 버전, 네트워크 CIDR 등 최소 변수 |
 | `site.yml` | 위 네 단계(bootstrap → kubeadm → Calico → ArgoCD)만 수행 |
 | `playbooks/02-master-init.yml` `03-worker-join.yml` 등 | kubeadm 관련 태스크 |
