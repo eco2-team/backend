@@ -14,8 +14,8 @@
 - **RabbitMQ + TaskIQ/Celery** 비동기 Task Queue로 AI 파이프라인을 처리하고, **EFK + Jaeger + LangSmith**로 로깅·트레이싱을 수집합니다.
 - 8개 도메인 마이크로서비스(auth, users, scan, chat, character, location, info, images)를 모노레포로 관리합니다.
 - Service(Closed): [https://frontend.dev.growbin.app](https://frontend.dev.growbin.app)
-- 상세 소개 페이지: [https://mangowhoiscloud.github.io/eco2/](https://mangowhoiscloud.github.io/eco2/)
-- 개발 리포트: [https://mangowhoiscloud.github.io/eco2/report.pdf](https://mangowhoiscloud.github.io/eco2/report.pdf)
+- 상세 소개 페이지: [https://mangowhois.ai/eco2/](https://mangowhois.ai/eco2/)
+- 개발 리포트: [https://tech.mangowhois.ai/eco2/report/ko.pdf](https://tech.mangowhois.ai/eco2/report/ko.pdf)
 
 ---
 
